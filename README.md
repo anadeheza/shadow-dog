@@ -5,10 +5,14 @@ In the game, you are a "shadow dog" that keeps running until it gets killed, but
 
 ## Keys જ⁀➴ ♡
 just the arrow keys actually
+
 → run (faster)
+
 ← run (backwards)
+
 ↑ jump
-↑ → roll! ;) (you go faster while jumping)
+
+↑ + → roll! ;) (you go faster while jumping)
 
 ## Game Over
 as i said, you have 5 lives, losing 1 each time you get hit, after that, you are going to be invencible for 2000ms (enough to avoid the next enemy)
