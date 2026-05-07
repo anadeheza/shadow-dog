@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#canvas1 {
+    display: block;
+    image-rendering: pixelated;
+}
+
+#playerImage, #backgroundImage, #enemyImage {
+    display: none;
+}
